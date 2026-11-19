@@ -16,4 +16,3 @@ int main()
             st.insert(c);
         cout<<(st.size())*2<<endl;
     }
-}

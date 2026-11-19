@@ -38,3 +38,25 @@ int main()
         }
     }
 }
+
+
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	int t;cin>>t;
+	while(t--){
+	    int x,y;cin>>x>>y;
+	    string s;cin>>s;
+	    int a=s.size();
+	    if(x==y)cout<<"YES"<<endl;
+    	 else{
+    	    for(int i=0;i<x-1;i++)
+    	        if(s[i]==s[i+1])a--;
+    	    if(a==y)cout<<"YES"<<endl;
+    	    else cout<<"NO"<<endl;
+    	 }
+	}
+}
